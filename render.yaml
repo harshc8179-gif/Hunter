@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: hunter-ai
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: NODE_ENV
+        value: production
+      - key: CONTACT_EMAIL
+        value: hustle8179@gmail.com
