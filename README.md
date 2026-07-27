@@ -1,4 +1,4 @@
-# Hunter.AI — AI & Automation Agency Website
+# Hunter.AI —
 
 A premium, enterprise-grade AI & Automation Agency website built with Next.js 15, TypeScript, Tailwind CSS, Framer Motion, and Shadcn/UI.
 
